@@ -13,3 +13,5 @@
     * Remember, EIR is just potentially infectious bites on a person/unit time. The FOI on a human would be b*EIR. Of course given an EIR, our "b" for the ABM is now a potentially complex formula given by the PATHOGEN model chosen by the user. In PfSI it matches up to this.
 
 ### Population Level Models and PfLOME
+* To get PfLOME working with MACRO (ABM for humans, population model for mosquitoes), each human just needs to expose a vector `kappaStrains` or something giving the relative infectiousness of each strain to mosquito. From here we can go one of two ways:
+    * Pathogen transmission as movement: from the pathogen side of things, they exist on a bipartite network. In this case the humans have `nHumans` nodes and the mosquitoes only have 1 node because its a population level model.
