@@ -9,3 +9,4 @@
       bitesOnHumans = table(sample(x = nHumans,size = totalEIR,replace = TRUE,prob = allKappas))```
 * But how to calculate EIR? For RM model (diff eqn formula) it should be equal to V*(frac infected mosy) = EIR.
     * Vectorial Capacity (V): <a href="https://www.codecogs.com/eqnedit.php?latex=V=\frac{ma^{2}e^{-gn}}{g}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V=\frac{ma^{2}e^{-gn}}{g}" title="V=\frac{ma^{2}e^{-gn}}{g}" /></a>
+    * Fraction of infected mosquitoes: <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{c}{1&plus;a(\frac{c}{g})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{c}{1&plus;a(\frac{c}{g})}" title="\frac{c}{1+a(\frac{c}{g})}" /></a> here c is the human to mosquito transmission efficiency.
