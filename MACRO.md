@@ -11,3 +11,5 @@
     * Vectorial Capacity (V): <a href="https://www.codecogs.com/eqnedit.php?latex=V=\frac{ma^{2}e^{-gn}}{g}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V=\frac{ma^{2}e^{-gn}}{g}" title="V=\frac{ma^{2}e^{-gn}}{g}" /></a>
     * Fraction of infected mosquitoes: <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{c}{1&plus;a(\frac{c}{g})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{c}{1&plus;a(\frac{c}{g})}" title="\frac{c}{1+a(\frac{c}{g})}" /></a> here c is the human to mosquito transmission efficiency.
     * Remember, EIR is just potentially infectious bites on a person/unit time. The FOI on a human would be b*EIR. Of course given an EIR, our "b" for the ABM is now a potentially complex formula given by the PATHOGEN model chosen by the user. In PfSI it matches up to this.
+
+### Population Level Models and PfLOME
