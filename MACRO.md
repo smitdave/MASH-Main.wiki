@@ -7,3 +7,5 @@
       totalEIR = 50
       allKappas =  c(1,1.5,2,1,1.25)
       bitesOnHumans = table(sample(x = nHumans,size = totalEIR,replace = TRUE,prob = allKappas))```
+* But how to calculate EIR? For RM model (diff eqn formula) it should be equal to V*(frac infected mosy) = EIR.
+    * Vectorial Capacity (V): $V=\frac{ma^{2}e^{-gn}}{g}$
