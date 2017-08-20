@@ -14,4 +14,5 @@
 
 ### Population Level Models and PfLOME
 * To get PfLOME working with MACRO (ABM for humans, population model for mosquitoes), each human just needs to expose a vector `kappaStrains` or something giving the relative infectiousness of each strain to mosquito. From here we can go one of two ways:
-    * Pathogen transmission as movement: from the pathogen side of things, they exist on a bipartite network. In this case the humans have `nHumans` nodes and the mosquitoes only have 1 node because its a population level model.
+    * Pathogen transmission as movement: from the pathogen side of things, they exist on a bipartite network. In this case the humans have `nHumans` nodes and the mosquitoes only have 1 node because its a population level model. THIS IDEA NEEDS MORE DEVELOPMENT.
+    * As distribution over strains in mosquito reservoir: this method simple, if we have infectiousness to mosquitoes over all strains in human population, we then know the distribution of strains in mosquitoes EIP days later. Sample from this to redistribute to people.
