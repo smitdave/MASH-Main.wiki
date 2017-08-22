@@ -6,3 +6,4 @@
 
 ## Environments
 * Write a function for MASHcpp::HashMap that should be assigned to live in the `private$storage` and finds all values in that environment and applies a function across them (should do a check that the function does not return anything?). This is how we will do `eapply` without output across these things until I figure out the C code.
+* WRT above note, it appears Defn.h is not an exported header (check Makefiles for r-source code to confirm); then I should do something like the Rcpp people here: http://dirk.eddelbuettel.com/code/rcpp/html/Environment_8h_source.html, especially `find()` which calls `Rf_eval()`; seems to line up with `do_eapply` from the envir.c source code.
