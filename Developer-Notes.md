@@ -1,5 +1,8 @@
 # Developer Notes
 
+## Package Development
+* After making a new package, before doing anything, delete NAMESPACE and run: `roxygen2::roxygenize('.', roclets=c('rd', 'collate', 'namespace'))` to force roxygen2 to overwrite existing NAMESPACE and manage that file from here on out.
+
 ## External Pointers (including RcppR6)
 * Rcpp XPtr behavior: is it possible to print how many memory cells are freed up when an XPtr is deleted (finalizer called, garbage collected, C++ object deleted...we hope)?
 * Any time you want to have a RcppR6 object live inside of a R6 object as a field, you have to do it upon initialization, NOT in the class definition (ie; the definition of `R6ClassGenerator`). If you mess up and do that, then all instantiations of the class will point to the same RcppR6 object. Instead, do it in the constructor.
