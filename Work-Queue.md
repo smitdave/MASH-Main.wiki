@@ -1,6 +1,7 @@
 # Sean
+1. `PfMOI`: update to mirror `PfSI` module. All PATHOGEN modules need to have a method XX.get_history() that returns the relevant transmission history of the mosquito-stage pathogen object (used in `writeAndDelete_MosquitoFemale`)
 
 # Biyonka
-1. Update documentation for `MASH-MAIN/MASH-MACRO/HUMAN-Human-Class.R` using the human pop file and HashMap file as a guide.
+1. Visualizations & Movement Kernels:
 
 # Héctor
